@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fire cake</title>
+    <link rel="stylesheet" href="cake.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Fire Cake Studio</div>
+            <div class="tagline">Savor the Perfect Cake!</div>
+        </div>
+    </header>
+    <section class="hero">
+        <div class="container">
+            <h1>Savor the Perfect Cake!</h1>
+            <p>Your favorite cakes and cookies with traditional recipes and high-quality ingredients.Experience sweetness like never before.</p>
+            <a href="#menu" class="btn">View Our Cakes</a>
+        </div>
+    </section>
+    <section class="why-us">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us?</h2>
+            <p>We combine  traditional baking techniques with modern flavors to create unforgettable cake experiences.Each cake is a masterpiece of taste and design. </p>
+        </div>
+    </section>
+    <section class="menu" id="menu">
+        <div class="container">
+            <h2 class="section-title">Our Signature Cakes</h2>
+            <div class="menu-items">
+                <div class="menu-item" >
+                    <div class="menu-icon">🎂</div>
+                    <h3>Chocolate Fudge</h3>
+                    <p class="menu-description">Rich  chocolate cake with fudge frosting</p>
+                    <div class="price">250 Birr</div>
+                    <div class="per-unit">per cake </div>
+                    <button class="btn add-btn" data-name="Chocolate Fudge" data-price="250">Add to order</button>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-icon">🍓</div>
+                    <h3>Strawberry Delight</h3>
+                    <p class="menu-description">Vanilla cake with fresh strawberry filling</p>
+                    <div class="price">280 Birr</div>
+                    <div class="per-unit">per cake</div>
+                    <button class="btn add-btn" data-name="Strawberry Delight" data-price="280">Add to order</button>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-icon">🥕</div>
+                    <h3>Carrot Cake</h3>
+                    <p class="menu-description">Spiced carrot cake with cream cheese frosting</p>
+                    <div class="price">300 Birr</div>
+                    <div class="per-unit">per cake</div>
+                    <button class="btn add-btn" data-name="Carrot Cake" data-price="300">Add to order</button>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-icon">🍰</div>
+                    <h3>Red Velvet</h3>
+                    <p class="menu-description">Classic red velvet with cream cheese frosting</p>
+                    <div class="price">350 Birr</div>
+                    <div class="per-unit">per cake</div>
+                    <button class="btn add-btn" data-name="Red Velvet" data-price="350">Add to order</button>
+                </div>
+            
+            </div>
+        </div>
+    </section>
+    <section class="order" id="order">
+        <div class="container">
+            <h2 class="section-title">Your Order</h2>
+            <p id="empty-msg">Your order is empty. Add a cake from the menu above.</p>
+            <ul id="order-list"></ul>
+            <div class="order-total" id="order-total"></div>
+            <button class="btn" id="clear-btn" hidden>Clear order</button>
+
+            <div id="checkout" hidden>
+                <h3>Place your order</h3>
+                <input type="text" id="cust-name" placeholder="Your name">
+                <input type="tel" id="cust-phone" placeholder="Phone (09XXXXXXXX)">
+                <p id="form-error"></p>
+                <button class="btn" id="place-btn">Place order</button>
+            </div>
+            <p id="thanks-msg" hidden></p>
+        </div>
+    </section>
+    <section class="special">
+        <div class="container">
+            <h2 class="section-title">Special Offers</h2>
+            <div class="special-box">
+                <h3>Weekend Happy Hours</h3>
+                <p id="offer-status"></p>
+                <p>Saturday and Sunday: 10 AM-2 PM</p>
+                <div class="price">20% OFF</div>
+                <p class="per-unit">on all custom cakes</p>
+            </div>
+        </div>
+    </section>
+    <section class="visit">
+        <div class="container">
+            <h2 class="section-title">Visit  Us Today</h2>
+            <div class="visit-price">200 Birr</div>
+            <p class="visit-note">Starting price for custom wedding cakes.Contact us for a personalized quote based on your design and size requirements.</p>
+            <a href="#contact" class="btn" style="margin-top: 30px;">Book consultation</a>
+
+        </div>
+    </section>
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Customer Testimonials</h2>
+            <p> We are so grateful  for your business! We would like to thankyou for chooosing ou cake studio. </p>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <p>"I highly recommended Fire cake's.Her cakes are amazing and the service is excellent! "</p>
+                    <div class="client"> -Koket N.</div>
+                </div>
+                <div class="testimonial">
+                    <p>"My  graduation cake was absolutely  beautiful and tasted better than it looked!"</p>
+                    <div class="client">-Akiya N.</div>
+                </div>
+                <div class="testimonial">
+                    <p>"Best birthday cakes in town! I love the design and taste was perfect.</p>
+                    <div class="client">-Bontu N.</div>
+                </div>
+                
+                  <div class="testimonial">
+                    <p>"It's taste and design is more than my expectation."</p>
+                    <div class="client">-Sifen W.</div>
+                  </div>
+            </div>
+        </div>
+    </section>
+    <section class="cake-shop">
+        <div class="container">
+            <h2 class="section-title">Custom Cake Packages</h2>
+            <div class="cake-items">
+                <div class="cake-price">250 Birr</div>
+                <div class="cake-price">200 Birr</div>
+                <div class="cake-price">150 Birr</div>
+            </div>
+            <p style="text-align: center; margin-top: 20px; color: #8D6E63; font-size: 18px;">Basic | Premium | Deluxe package prices per serving </p>
+        </div>
+    </section>
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us </h2>
+            <div class="contact-info">
+                <p><i class="fas fa-map-marker-alt"></i> 123 Sweet Street,Chancho City</p>
+                <p><i class="fas fa-phone"></i> (+251) 901073648</p>
+                 <p><i class="fas fa-envelope"></i> hello@firecakestudio.com</p>
+                 <p><i class="fas fa-clock"></i> Open: Monday-Saturday 8:00 AM - 8:00 PM</p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        
+        <div class="container">
+            <div class="footer-logo">Cake Studio</div>
+            <p>Savor the Perfect Cake!Your favorite recipes crafted with love and tradition.</p>
+            <div class="copyright">
+                  © 2024 Cake Studio.All right reserved.<br>
+                  Made with  ❤️ and lots of sugar!
+
+            </div>
+        </div>
+    </footer>
+    <button id="top-btn" aria-label="Back to top">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>
